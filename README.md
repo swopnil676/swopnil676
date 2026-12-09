@@ -31,28 +31,26 @@
 
 ## 🚀 Featured Projects
 
-### 🤖 Machine Learning & Data Science
+## 🤖 Machine Learning & Data Science
 
 <table>
 <tr>
 <td width="50%" align="center">
 
-### 🧠 Mental Health Score Predictor
+### 😊 Mental Health Score Predictor
 
-<p>A Machine Learning application that predicts a mental-health-related score using lifestyle and behavioral inputs.</p>
+Lifestyle-based mental health score prediction.
 
-**Python • Scikit-learn • Pandas • FastAPI**
+**Python · Scikit-learn · FastAPI**
 
 <a href="https://github.com/swopnil676/MENTAL-HEALTH-SCORE-PREDICTOR">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white">
+<img src="https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github">
 </a>
-
 <a href="https://mental-health-score-predictor-1-ldvt.onrender.com">
-<img src="https://img.shields.io/badge/LIVE_APPLICATION-2EA44F?style=for-the-badge&logo=render&logoColor=white">
+<img src="https://img.shields.io/badge/Live-Open_App-2ea44f?style=for-the-badge&logo=render">
 </a>
-
 <a href="https://mental-health-score-predictor-t3vo.onrender.com">
-<img src="https://img.shields.io/badge/LIVE_API-0078D4?style=for-the-badge">
+<img src="https://img.shields.io/badge/API-Open_API-0078D4?style=for-the-badge">
 </a>
 
 </td>
@@ -60,38 +58,42 @@
 
 ### 🚗 Car Price Prediction
 
-<p>A Machine Learning model that predicts car prices based on vehicle features through a REST API.</p>
+Predicts car prices using machine learning.
 
-**Python • Scikit-learn • Pandas • FastAPI**
+**Python · Scikit-learn · FastAPI**
 
 <a href="https://github.com/swopnil676/CAR-PRICE-PREDICTION_copy">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white">
+<img src="https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github">
+</a>
+<a href="YOUR_CAR_PRICE_APP_URL">
+<img src="https://img.shields.io/badge/Live-Open_App-2ea44f?style=for-the-badge">
 </a>
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" align="center">
 
-### 😊 Sentiment Analysis CLI
+### 💬 Sentiment Analysis CLI
 
-<p>A command-line application for analyzing text sentiment with persistent analysis history.</p>
+Text sentiment analysis using VADER.
 
-**Python • NLTK • VADER • JSON • OOP**
+**Python · NLTK · VADER · JSON**
 
 <a href="https://github.com/swopnil676/AI-POWERED-SENTIMENT-ANALYSIS-TOOL">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white">
+<img src="https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github">
 </a>
+
+<sub>CLI application — no web deployment link yet.</sub>
 
 </td>
 <td width="50%" align="center">
 
-### 📊 More ML Projects
+### 🧠 More ML Projects
 
-<p>Exploring predictive modeling, data analysis, feature engineering, and practical machine learning applications.</p>
+More machine learning projects coming soon.
 
-**Python • NumPy • Pandas • Scikit-learn**
+**Python · ML · Data Science**
 
 </td>
 </tr>
@@ -99,7 +101,7 @@
 
 ---
 
-### 🧠 Generative AI & Intelligent Applications
+## 🧠 Generative AI & Intelligent Applications
 
 <table>
 <tr>
@@ -107,47 +109,66 @@
 
 ### 🎭 Moodline – Emotion Intelligence System
 
-<p>An emotion intelligence application designed to analyze text and provide emotion-related insights.</p>
+Emotion-focused intelligent application.
 
-**Python • NLP • Machine Learning**
+**Python · NLP · Machine Learning**
 
-<!-- Add your repository URL below -->
+<a href="YOUR_MOODLINE_REPO_URL">
+<img src="https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github">
+</a>
+<a href="YOUR_MOODLINE_LIVE_URL">
+<img src="https://img.shields.io/badge/Live-Open_App-2ea44f?style=for-the-badge">
+</a>
 
 </td>
 <td width="50%" align="center">
 
 ### 🎬 AI Video Assistant
 
-<p>An AI-powered video analysis application that processes audio, generates transcripts, summaries, and action items.</p>
+Video analysis, transcription, summaries and action items.
 
-**Python • Whisper • Streamlit • LLMs**
+**Python · Streamlit · Whisper · LLMs**
 
-<!-- Add your repository URL below -->
+<a href="YOUR_VIDEO_ASSISTANT_REPO_URL">
+<img src="https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github">
+</a>
+<a href="YOUR_VIDEO_ASSISTANT_LIVE_URL">
+<img src="https://img.shields.io/badge/Live-Open_App-2ea44f?style=for-the-badge">
+</a>
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" align="center">
 
 ### 🔬 AI Research System
 
-<p>An AI-powered research workflow that searches, analyzes information, and generates structured research reports.</p>
+AI-powered research workflow with web search, writing and critique.
 
-**Python • LangChain • Tavily • Streamlit**
+**Python · LangChain · Tavily · LLMs**
 
-<!-- Add your repository URL below -->
+<a href="YOUR_RESEARCH_SYSTEM_REPO_URL">
+<img src="https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github">
+</a>
+<a href="YOUR_RESEARCH_SYSTEM_LIVE_URL">
+<img src="https://img.shields.io/badge/Live-Open_App-2ea44f?style=for-the-badge">
+</a>
 
 </td>
 <td width="50%" align="center">
 
 ### 🎥 CineSage
 
-<p>A Python application for structured movie information and data validation.</p>
+AI-powered movie information and structured output application.
 
-**Python • Pydantic**
+**Python · Pydantic · Generative AI**
 
-<!-- Add your repository URL below -->
+<a href="YOUR_CINESAGE_REPO_URL">
+<img src="https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github">
+</a>
+<a href="YOUR_CINESAGE_LIVE_URL">
+<img src="https://img.shields.io/badge/Live-Open_App-2ea44f?style=for-the-badge">
+</a>
 
 </td>
 </tr>
