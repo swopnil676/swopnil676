@@ -34,6 +34,7 @@
 
 ## 🚀 Featured Projects
 
+
 ## 🤖 Machine Learning & Data Science
 
 <table>
@@ -44,16 +45,14 @@
 
 Lifestyle-based mental health score prediction.
 
-**Python · Scikit-learn · FastAPI**
-
 <a href="https://github.com/swopnil676/MENTAL-HEALTH-SCORE-PREDICTOR">
-<img src="https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github">
+<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github">
 </a>
 <a href="https://mental-health-score-predictor-1-ldvt.onrender.com">
-<img src="https://img.shields.io/badge/Live-Open_App-2ea44f?style=for-the-badge&logo=render">
+<img src="https://img.shields.io/badge/Live-Application-2ea44f?style=for-the-badge&logo=render">
 </a>
-<a href="https://mental-health-score-predictor-t3vo.onrender.com">
-<img src="https://img.shields.io/badge/API-Open_API-0078D4?style=for-the-badge">
+<a href="https://mental-health-score-predictor-t3vo.onrender.com/docs">
+<img src="https://img.shields.io/badge/Backend-API-0078D4?style=for-the-badge">
 </a>
 
 </td>
@@ -61,15 +60,16 @@ Lifestyle-based mental health score prediction.
 
 ### 🚗 Car Price Prediction
 
-Predicts car prices using machine learning.
+Used car price prediction using Random Forest.
 
-**Python · Scikit-learn · FastAPI**
-
-<a href="https://github.com/swopnil676/CAR-PRICE-PREDICTION_copy">
-<img src="https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github">
+<a href="https://github.com/swopnil676/CAR-PRICE-PREDICTION">
+<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github">
 </a>
-<a href="YOUR_CAR_PRICE_APP_URL">
-<img src="https://img.shields.io/badge/Live-Open_App-2ea44f?style=for-the-badge">
+<a href="https://car-price-prediction-bdxxqvprffszgjrn9bej73.streamlit.app/">
+<img src="https://img.shields.io/badge/Live-Application-2ea44f?style=for-the-badge&logo=streamlit">
+</a>
+<a href="https://car-price-prediction-3-ooum.onrender.com/docs">
+<img src="https://img.shields.io/badge/Backend-API-0078D4?style=for-the-badge">
 </a>
 
 </td>
@@ -81,22 +81,44 @@ Predicts car prices using machine learning.
 
 Text sentiment analysis using VADER.
 
-**Python · NLTK · VADER · JSON**
-
 <a href="https://github.com/swopnil676/AI-POWERED-SENTIMENT-ANALYSIS-TOOL">
-<img src="https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github">
+<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github">
 </a>
-
-<sub>CLI application — no web deployment link yet.</sub>
 
 </td>
 <td width="50%" align="center">
 
-### 🧠 More ML Projects
+### ❤️ Heart Stroke Prediction
 
-More machine learning projects coming soon.
+Machine learning-based heart stroke prediction.
 
-**Python · ML · Data Science**
+<a href="https://github.com/swopnil676/HEART-STROKE-PREDICTION">
+<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github">
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+### 🏠 NYC Room Type Predictor
+
+Predicting room types using NYC accommodation data.
+
+<a href="https://github.com/swopnil676/NYC-ROOM-TYPE-PREDICTOR">
+<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github">
+</a>
+
+</td>
+<td width="50%" align="center">
+
+### 🎬 Movie Recommendation System
+
+Content-based movie recommendations using TF-IDF.
+
+<a href="https://github.com/swopnil676/MOVIE-RECOMENDATION-SYSTEM">
+<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github">
+</a>
 
 </td>
 </tr>
@@ -112,15 +134,16 @@ More machine learning projects coming soon.
 
 ### 🎭 Moodline – Emotion Intelligence System
 
-Emotion-focused intelligent application.
+Deep learning-based text emotion detection using BiGRU.
 
-**Python · NLP · Machine Learning**
-
-<a href="YOUR_MOODLINE_REPO_URL">
-<img src="https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github">
+<a href="https://github.com/swopnil676/EMOTIONS-INTELLIGENCE-SYSTEM">
+<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github">
 </a>
-<a href="YOUR_MOODLINE_LIVE_URL">
-<img src="https://img.shields.io/badge/Live-Open_App-2ea44f?style=for-the-badge">
+<a href="https://emotions-intelligence-system.onrender.com">
+<img src="https://img.shields.io/badge/Live-Application-2ea44f?style=for-the-badge&logo=render">
+</a>
+<a href="https://emotions-intelligence-system.onrender.com/docs">
+<img src="https://img.shields.io/badge/Backend-API-0078D4?style=for-the-badge">
 </a>
 
 </td>
@@ -128,15 +151,10 @@ Emotion-focused intelligent application.
 
 ### 🎬 AI Video Assistant
 
-Video analysis, transcription, summaries and action items.
+Video transcription, summarization, insights and RAG-based chatbot.
 
-**Python · Streamlit · Whisper · LLMs**
-
-<a href="YOUR_VIDEO_ASSISTANT_REPO_URL">
-<img src="https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github">
-</a>
-<a href="YOUR_VIDEO_ASSISTANT_LIVE_URL">
-<img src="https://img.shields.io/badge/Live-Open_App-2ea44f?style=for-the-badge">
+<a href="https://github.com/swopnil676/AI-Video-Assistant">
+<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github">
 </a>
 
 </td>
@@ -144,34 +162,47 @@ Video analysis, transcription, summaries and action items.
 <tr>
 <td width="50%" align="center">
 
-### 🔬 AI Research System
+### 🔬 Multi-Agent AI Research System
 
-AI-powered research workflow with web search, writing and critique.
+AI-powered research, web search, report generation and evaluation.
 
-**Python · LangChain · Tavily · LLMs**
-
-<a href="YOUR_RESEARCH_SYSTEM_REPO_URL">
-<img src="https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github">
+<a href="https://github.com/swopnil676/AI-Research-System">
+<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github">
 </a>
-<a href="YOUR_RESEARCH_SYSTEM_LIVE_URL">
-<img src="https://img.shields.io/badge/Live-Open_App-2ea44f?style=for-the-badge">
+<a href="https://ai-research-system-6gg23ngynkanpldfcynmtt.streamlit.app/">
+<img src="https://img.shields.io/badge/Live-Application-2ea44f?style=for-the-badge&logo=streamlit">
 </a>
 
 </td>
 <td width="50%" align="center">
 
-### 🎥 CineSage
+### 🤖 Gemini Terminal Chatbot
 
-AI-powered movie information and structured output application.
+LLM-powered terminal chatbot using Gemini.
 
-**Python · Pydantic · Generative AI**
-
-<a href="YOUR_CINESAGE_REPO_URL">
-<img src="https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github">
+<a href="https://github.com/swopnil676/Gemini-3.6-Flash-Terminal-Chatbot">
+<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github">
 </a>
-<a href="YOUR_CINESAGE_LIVE_URL">
-<img src="https://img.shields.io/badge/Live-Open_App-2ea44f?style=for-the-badge">
-</a>
+
+</td>
+<td width="50%" align="center">
+
+
+<tr>
+<td width="50%" align="center">
+
+### 🎬 CineSage – AI Movie Information Extractor
+
+Extracts structured movie information from natural-language descriptions using LLMs.
+
+**Tech Stack:** Python, Streamlit, LangChain, Google Gemini, Pydantic.
+
+</td>
+<td width="50%" align="center">
+
+### 🚀 More GenAI Projects
+
+Exploring LLMs, AI agents, and intelligent applications.
 
 </td>
 </tr>
