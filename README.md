@@ -154,10 +154,10 @@ Deep learning-based text emotion detection using BiGRU.
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 <a href="https://emotions-intelligence-system.onrender.com">
-<img src="https://img.shields.io/badge/Live-Application-2ea44f?style=for-the-badge&logo=render">
+<img src="https://img.shields.io/badge/Live Application-2ea44f?style=for-the-badge&logo=render">
 </a>
 <a href="https://emotions-intelligence-system.onrender.com/docs">
-<img src="https://img.shields.io/badge/Backend-API-0078D4?style=for-the-badge">
+<img src="https://img.shields.io/badge/Backend API-0078D4?style=for-the-badge">
 </a>
 </td>
 
@@ -188,7 +188,7 @@ AI-powered research, web search, report generation and evaluation.
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 <a href="https://ai-research-system-6gg23ngynkanpldfcynmtt.streamlit.app/">
-<img src="https://img.shields.io/badge/Live-Application-2ea44f?style=for-the-badge&logo=streamlit">
+<img src="https://img.shields.io/badge/Live Application-2ea44f?style=for-the-badge&logo=streamlit">
 </a>
 </td>
 </tr>
