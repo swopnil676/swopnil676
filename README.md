@@ -161,27 +161,34 @@ A collection of DSA problems and solutions focused on algorithms, STL, and probl
 ---
 
 ## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=swopnil676&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub trophies">
-</p>
+![](https://github-profile-trophy.vercel.app/?username=swopnil676&theme=shadow_blue&no-frame=false&no-bg=true&margin-w=4)
 
 ---
 
-## 📈 Contribution Graph
+<h2>📈 Contribution Graph</h2>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=swopnil676&theme=tokyo-night&hide_border=true" alt="Contribution graph">
-</p>
+<div align="center">
+  <img
+    src="https://github.pumbas.net/api/contributions/swopnil676"
+    alt="Swopnil's Contribution Graph"
+    width="900"
+  />
+</div>
+
+---
+
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+
+[![](https://komarev.com/ghpvc/?username=swopnil676&icon=9&color=8)](https://visitcount.itsvg.in)
 
 ---
 
 ## 🧠 Engineering Philosophy
 
 <p align="center">
-  <b>Learn • Build • Solve • Improve</b>
+  ⭐ <strong>Code • Learn • Build • Innovate</strong> ⭐
 </p>
 
-<p align="center">
-  Always learning, always building, and getting better one project at a time. 🚀
-</p>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
