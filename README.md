@@ -158,8 +158,6 @@ Video transcription, summarization, insights and RAG-based chatbot.
 </a>
 
 </td>
-</tr>
-<tr>
 <td width="50%" align="center">
 
 ### 🔬 Multi-Agent AI Research System
