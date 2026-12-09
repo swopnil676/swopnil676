@@ -28,58 +28,275 @@
 
 ---
 
+
 ## 🚀 Featured Projects
 
 ### 🤖 Machine Learning & Data Science
 
-| Project | Description | Technologies |
-|---|---|---|
-| **Mental Health Score Predictor** | Predicts a mental-health-related score from lifestyle and behavioral inputs. Includes an API and web application. | Python, Scikit-learn, Pandas, FastAPI |
-| **Car Price Prediction** | Predicts car prices using machine learning and provides API-based predictions. | Python, Scikit-learn, FastAPI |
-| **Sentiment Analysis CLI** | Analyzes text sentiment and maintains analysis history. | Python, NLTK, VADER, JSON |
+<table>
+<tr>
+<td width="50%" align="center">
 
-#### Project Links
+### 🧠 Mental Health Score Predictor
 
-- [Mental Health Score Predictor](https://github.com/swopnil676/MENTAL-HEALTH-SCORE-PREDICTOR)
-- [Live Web Application](https://mental-health-score-predictor-1-ldvt.onrender.com)
-- [Live API](https://mental-health-score-predictor-t3vo.onrender.com)
-- [Car Price Prediction](https://github.com/swopnil676/CAR-PRICE-PREDICTION_copy)
-- [Sentiment Analysis CLI](https://github.com/swopnil676/AI-POWERED-SENTIMENT-ANALYSIS-TOOL)
+<p>A Machine Learning application that predicts a mental-health-related score using lifestyle and behavioral inputs.</p>
+
+**Python • Scikit-learn • Pandas • FastAPI**
+
+<a href="https://github.com/swopnil676/MENTAL-HEALTH-SCORE-PREDICTOR">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+<a href="https://mental-health-score-predictor-1-ldvt.onrender.com">
+<img src="https://img.shields.io/badge/LIVE_APPLICATION-2EA44F?style=for-the-badge&logo=render&logoColor=white">
+</a>
+
+<a href="https://mental-health-score-predictor-t3vo.onrender.com">
+<img src="https://img.shields.io/badge/LIVE_API-0078D4?style=for-the-badge">
+</a>
+
+</td>
+<td width="50%" align="center">
+
+### 🚗 Car Price Prediction
+
+<p>A Machine Learning model that predicts car prices based on vehicle features through a REST API.</p>
+
+**Python • Scikit-learn • Pandas • FastAPI**
+
+<a href="https://github.com/swopnil676/CAR-PRICE-PREDICTION_copy">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+### 😊 Sentiment Analysis CLI
+
+<p>A command-line application for analyzing text sentiment with persistent analysis history.</p>
+
+**Python • NLTK • VADER • JSON • OOP**
+
+<a href="https://github.com/swopnil676/AI-POWERED-SENTIMENT-ANALYSIS-TOOL">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</td>
+<td width="50%" align="center">
+
+### 📊 More ML Projects
+
+<p>Exploring predictive modeling, data analysis, feature engineering, and practical machine learning applications.</p>
+
+**Python • NumPy • Pandas • Scikit-learn**
+
+</td>
+</tr>
+</table>
+
+---
 
 ### 🧠 Generative AI & Intelligent Applications
 
-| Project | Description | Technologies |
-|---|---|---|
-| **Moodline – Emotion Intelligence System** | Emotion-focused application for analyzing text and presenting insights. | Python, NLP, ML |
-| **AI Video Assistant** | Processes video/audio, generates transcripts, summaries, and action items. | Python, Whisper, Streamlit, LLMs |
-| **AI Research System** | AI-powered research workflow for searching, analyzing, and generating reports. | Python, LangChain, Tavily, Streamlit |
-| **CineSage** | Structured movie information application. | Python, Pydantic |
+<table>
+<tr>
+<td width="50%" align="center">
+
+### 🎭 Moodline – Emotion Intelligence System
+
+<p>An emotion intelligence application designed to analyze text and provide emotion-related insights.</p>
+
+**Python • NLP • Machine Learning**
+
+<!-- Add your repository URL below -->
+
+</td>
+<td width="50%" align="center">
+
+### 🎬 AI Video Assistant
+
+<p>An AI-powered video analysis application that processes audio, generates transcripts, summaries, and action items.</p>
+
+**Python • Whisper • Streamlit • LLMs**
+
+<!-- Add your repository URL below -->
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+### 🔬 AI Research System
+
+<p>An AI-powered research workflow that searches, analyzes information, and generates structured research reports.</p>
+
+**Python • LangChain • Tavily • Streamlit**
+
+<!-- Add your repository URL below -->
+
+</td>
+<td width="50%" align="center">
+
+### 🎥 CineSage
+
+<p>A Python application for structured movie information and data validation.</p>
+
+**Python • Pydantic**
+
+<!-- Add your repository URL below -->
+
+</td>
+</tr>
+</table>
+
+---
 
 ### 💻 DSA & Problem Solving
 
-**Data Structures and Algorithms in C++**
+<table>
+<tr>
+<td align="center" width="100%">
 
-A collection of DSA problems and solutions focused on algorithms, STL, and problem-solving.
+### ⚡ Data Structures & Algorithms in C++
 
-- Language: C++
-- Platforms: LeetCode and Codeforces
+<p>A collection of DSA problems and solutions focused on algorithms, STL, coding patterns, and problem-solving.</p>
 
-[View DSA Repository](https://github.com/swopnil676/Data-Structures-and-Algorithms-in-CPP)
+**C++ • STL • LeetCode • Codeforces**
+
+<a href="https://github.com/swopnil676/Data-Structures-and-Algorithms-in-CPP">
+<img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 🗂️ Python Management Systems
 
-| Project | Description | Technologies |
-|---|---|---|
-| [Student Management System](https://github.com/swopnil676/STUDENT-MANAGEMENT-SYSTEM) | Manages student records. | Python, OOP |
-| [Bank Management System](https://github.com/swopnil676/BANK-MANAGEMENT-SYSTEM) | Manages accounts and transactions. | Python, CSV |
-| [Hospital Management System](https://github.com/swopnil676/HOSPITAL-MANAGEMENT-SYSTEM) | Manages patient records with GUI and CLI. | Python, Tkinter |
-| [Movie Ticket Booking System](https://github.com/swopnil676/MOVIE-TICKET-BOOKING-SYSTEM) | Manages movie bookings and cancellations. | Python, CSV |
-| [Student Result Management System](https://github.com/swopnil676/STUDENT-RESULT-MANAGEMENT-SYSTEM) | Manages results and report cards. | Python, JSON |
-| [Attendance Management System](https://github.com/swopnil676/ATTENDENCE-MANAGEMENT-SYSTEM) | Tracks student attendance. | Python, JSON |
-| [Library Management System](https://github.com/swopnil676/LIBRARY-MANAGEMENT-SYSTEM) | Manages books and issue/return operations. | Python, CSV |
-| [Car Rental Management System](https://github.com/swopnil676/CAR-RENTAL-MANAGEMENT-SYSTEM) | Manages vehicle rentals and returns. | Python, CSV |
+<table>
+<tr>
+<td width="50%" align="center">
+
+### 📚 Student Management System
+
+<p>Manages student records and information.</p>
+
+**Python • OOP • File Handling**
+
+<a href="https://github.com/swopnil676/STUDENT-MANAGEMENT-SYSTEM">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</td>
+<td width="50%" align="center">
+
+### 🏦 Bank Management System
+
+<p>Manages customer accounts and transactions.</p>
+
+**Python • CSV • OOP**
+
+<a href="https://github.com/swopnil676/BANK-MANAGEMENT-SYSTEM">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+### 🏥 Hospital Management System
+
+<p>Manages patient records with GUI and CLI support.</p>
+
+**Python • Tkinter • CSV • OOP**
+
+<a href="https://github.com/swopnil676/HOSPITAL-MANAGEMENT-SYSTEM">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</td>
+<td width="50%" align="center">
+
+### 🎟️ Movie Ticket Booking System
+
+<p>Manages movies, seats, bookings, and cancellations.</p>
+
+**Python • CSV • OOP**
+
+<a href="https://github.com/swopnil676/MOVIE-TICKET-BOOKING-SYSTEM">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+### 📊 Student Result Management System
+
+<p>Manages student results, report cards, and rankings.</p>
+
+**Python • JSON • OOP**
+
+<a href="https://github.com/swopnil676/STUDENT-RESULT-MANAGEMENT-SYSTEM">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</td>
+<td width="50%" align="center">
+
+### 📋 Attendance Management System
+
+<p>Tracks student attendance using persistent JSON storage.</p>
+
+**Python • JSON • CLI**
+
+<a href="https://github.com/swopnil676/ATTENDENCE-MANAGEMENT-SYSTEM">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+### 📖 Library Management System
+
+<p>Manages books, searches, issue and return operations.</p>
+
+**Python • CSV • File Handling**
+
+<a href="https://github.com/swopnil676/LIBRARY-MANAGEMENT-SYSTEM">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</td>
+<td width="50%" align="center">
+
+### 🚘 Car Rental Management System
+
+<p>Manages cars, customers, rentals, returns, and availability.</p>
+
+**Python • CSV • OOP**
+
+<a href="https://github.com/swopnil676/CAR-RENTAL-MANAGEMENT-SYSTEM">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</td>
+</tr>
+</table>
+
 
 ---
 
