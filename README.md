@@ -126,12 +126,13 @@ Content-based movie recommendations using TF-IDF.
 
 ---
 
+
 ## 🧠 Generative AI & Intelligent Applications
 
 <table>
 <tr>
-<td width="50%" align="center">
-
+<td width="33%" align="center">
+<!-- Project 1: Moodline -->
 ### 🎭 Moodline – Emotion Intelligence System
 
 Deep learning-based text emotion detection using BiGRU.
@@ -145,10 +146,10 @@ Deep learning-based text emotion detection using BiGRU.
 <a href="https://emotions-intelligence-system.onrender.com/docs">
 <img src="https://img.shields.io/badge/Backend-API-0078D4?style=for-the-badge">
 </a>
-
 </td>
-<td width="50%" align="center">
 
+<td width="33%" align="center">
+<!-- Project 2: AI Video Assistant -->
 ### 🎬 AI Video Assistant
 
 Video transcription, summarization, insights and RAG-based chatbot.
@@ -156,10 +157,10 @@ Video transcription, summarization, insights and RAG-based chatbot.
 <a href="https://github.com/swopnil676/AI-Video-Assistant">
 <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github">
 </a>
-
 </td>
-<td width="50%" align="center">
 
+<td width="33%" align="center">
+<!-- Project 3: AI Research System -->
 ### 🔬 Multi-Agent AI Research System
 
 AI-powered research, web search, report generation and evaluation.
@@ -170,10 +171,12 @@ AI-powered research, web search, report generation and evaluation.
 <a href="https://ai-research-system-6gg23ngynkanpldfcynmtt.streamlit.app/">
 <img src="https://img.shields.io/badge/Live-Application-2ea44f?style=for-the-badge&logo=streamlit">
 </a>
-
 </td>
-<td width="50%" align="center">
+</tr>
 
+<tr>
+<td width="33%" align="center">
+<!-- Project 4: Gemini Chatbot -->
 ### 🤖 Gemini Terminal Chatbot
 
 LLM-powered terminal chatbot using Gemini.
@@ -181,26 +184,28 @@ LLM-powered terminal chatbot using Gemini.
 <a href="https://github.com/swopnil676/Gemini-3.6-Flash-Terminal-Chatbot">
 <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github">
 </a>
-
 </td>
-<td width="50%" align="center">
 
+<td width="33%" align="center">
+<!-- Project 5: CineSage -->
 ### 🎬 CineSage – AI Movie Information Extractor
 
 Extracts structured movie information from natural-language descriptions using LLMs.
 
-**Tech Stack:** Python, Streamlit, LangChain, Google Gemini, Pydantic.
-
+**Tech Stack:** Python, Pydantic, LangChain, Generative AI.
 </td>
-<td width="50%" align="center">
 
+<td width="33%" align="center">
+<!-- Project 6: More Projects -->
 ### 🚀 More GenAI Projects
 
 Exploring LLMs, AI agents, and intelligent applications.
-
 </td>
 </tr>
+
+<!-- Add future projects in a new row with three cells -->
 </table>
+
 
 ---
 
