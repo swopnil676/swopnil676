@@ -187,10 +187,6 @@ LLM-powered terminal chatbot using Gemini.
 </td>
 <td width="50%" align="center">
 
-
-<tr>
-<td width="50%" align="center">
-
 ### 🎬 CineSage – AI Movie Information Extractor
 
 Extracts structured movie information from natural-language descriptions using LLMs.
