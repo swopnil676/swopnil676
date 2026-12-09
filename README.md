@@ -44,8 +44,10 @@
 
 Lifestyle-based mental health score prediction.
 
+**Tech Stack:** Python, Scikit-learn, Pandas, FastAPI, HTML, CSS, JavaScript.
+
 <a href="https://github.com/swopnil676/MENTAL-HEALTH-SCORE-PREDICTOR">
-<img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 <a href="https://mental-health-score-predictor-1-ldvt.onrender.com">
 <img src="https://img.shields.io/badge/Live-Application-2ea44f?style=for-the-badge&logo=render">
@@ -61,8 +63,10 @@ Lifestyle-based mental health score prediction.
 
 Used car price prediction using Random Forest.
 
+**Tech Stack:** Python, Pandas, Scikit-learn, Random Forest, Streamlit, FastAPI.
+
 <a href="https://github.com/swopnil676/CAR-PRICE-PREDICTION">
-<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 <a href="https://car-price-prediction-bdxxqvprffszgjrn9bej73.streamlit.app/">
 <img src="https://img.shields.io/badge/Live-Application-2ea44f?style=for-the-badge&logo=streamlit">
@@ -80,8 +84,10 @@ Used car price prediction using Random Forest.
 
 Text sentiment analysis using VADER.
 
+**Tech Stack:** Python, NLTK, VADER, JSON, OOP.
+
 <a href="https://github.com/swopnil676/AI-POWERED-SENTIMENT-ANALYSIS-TOOL">
-<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
 </td>
@@ -91,8 +97,10 @@ Text sentiment analysis using VADER.
 
 Machine learning-based heart stroke prediction.
 
+**Tech Stack:** Python, Pandas, NumPy, Scikit-learn, Machine Learning.
+
 <a href="https://github.com/swopnil676/HEART-STROKE-PREDICTION">
-<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
 </td>
@@ -104,8 +112,10 @@ Machine learning-based heart stroke prediction.
 
 Predicting room types using NYC accommodation data.
 
+**Tech Stack:** Python, Pandas, NumPy, Scikit-learn, Machine Learning.
+
 <a href="https://github.com/swopnil676/NYC-ROOM-TYPE-PREDICTOR">
-<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
 </td>
@@ -115,8 +125,10 @@ Predicting room types using NYC accommodation data.
 
 Content-based movie recommendations using TF-IDF.
 
+**Tech Stack:** Python, Pandas, Scikit-learn, TF-IDF, NLP.
+
 <a href="https://github.com/swopnil676/MOVIE-RECOMENDATION-SYSTEM">
-<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
 </td>
@@ -124,7 +136,6 @@ Content-based movie recommendations using TF-IDF.
 </table>
 
 ---
-
 
 ## 🧠 Generative AI & Intelligent Applications
 
@@ -137,8 +148,10 @@ Content-based movie recommendations using TF-IDF.
 
 Deep learning-based text emotion detection using BiGRU.
 
+**Tech Stack:** Python, NLP, Deep Learning, BiGRU.
+
 <a href="https://github.com/swopnil676/EMOTIONS-INTELLIGENCE-SYSTEM">
-<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 <a href="https://emotions-intelligence-system.onrender.com">
 <img src="https://img.shields.io/badge/Live-Application-2ea44f?style=for-the-badge&logo=render">
@@ -155,8 +168,10 @@ Deep learning-based text emotion detection using BiGRU.
 
 Video transcription, summarization, insights and RAG-based chatbot.
 
+**Tech Stack:** Python, Streamlit, Whisper, LangChain, LLMs.
+
 <a href="https://github.com/swopnil676/AI-Video-Assistant">
-<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 </td>
 
@@ -167,8 +182,10 @@ Video transcription, summarization, insights and RAG-based chatbot.
 
 AI-powered research, web search, report generation and evaluation.
 
+**Tech Stack:** Python, Streamlit, LangChain, Tavily, LLMs.
+
 <a href="https://github.com/swopnil676/AI-Research-System">
-<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 <a href="https://ai-research-system-6gg23ngynkanpldfcynmtt.streamlit.app/">
 <img src="https://img.shields.io/badge/Live-Application-2ea44f?style=for-the-badge&logo=streamlit">
@@ -184,8 +201,10 @@ AI-powered research, web search, report generation and evaluation.
 
 LLM-powered terminal chatbot using Gemini.
 
+**Tech Stack:** Python, Google Gemini API, LLMs.
+
 <a href="https://github.com/swopnil676/Gemini-3.6-Flash-Terminal-Chatbot">
-<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 </td>
 
@@ -197,6 +216,10 @@ LLM-powered terminal chatbot using Gemini.
 Extracts structured movie information from natural-language descriptions using LLMs.
 
 **Tech Stack:** Python, Pydantic, LangChain, Generative AI.
+
+<a href="https://github.com/swopnil676/MOVIE-RECOMENDATION-SYSTEM">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
 </td>
 
 <td width="33%" align="center">
