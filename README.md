@@ -34,7 +34,6 @@
 
 ## 🚀 Featured Projects
 
-
 ## 🤖 Machine Learning & Data Science
 
 <table>
@@ -46,7 +45,7 @@
 Lifestyle-based mental health score prediction.
 
 <a href="https://github.com/swopnil676/MENTAL-HEALTH-SCORE-PREDICTOR">
-<img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github">
+<img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github">
 </a>
 <a href="https://mental-health-score-predictor-1-ldvt.onrender.com">
 <img src="https://img.shields.io/badge/Live-Application-2ea44f?style=for-the-badge&logo=render">
