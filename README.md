@@ -3,9 +3,12 @@
 <h3 align="center">AI/ML Enthusiast • Software Developer • DSA Practitioner</h3>
 
 <p align="center">
-  <a href="https://github.com/swopnil676">
-    <img src="https://komarev.com/ghpvc/?username=swopnil676&style=flat-square&color=blue" alt="Profile views">
-  </a>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Machine_Learning-F7931E?style=flat-square&logo=scikitlearn&logoColor=white">
+  <img src="https://img.shields.io/badge/Deep_Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white">
+  <img src="https://img.shields.io/badge/NLP-00A67E?style=flat-square">
+  <img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=flat-square">
+  <img src="https://img.shields.io/badge/Agentic_AI-181717?style=flat-square&logo=openai&logoColor=white">
 </p>
 
 <p align="center">
