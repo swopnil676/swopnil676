@@ -53,7 +53,7 @@ Lifestyle-based mental health score prediction.
 <img src="https://img.shields.io/badge/Live Application-2ea44f?style=for-the-badge&logo=render">
 </a>
 <a href="https://mental-health-score-predictor-t3vo.onrender.com/docs">
-<img src="https://img.shields.io/badge/Backend-API-0078D4?style=for-the-badge">
+<img src="https://img.shields.io/badge/Backend API-0078D4?style=for-the-badge">
 </a>
 
 </td>
@@ -69,10 +69,10 @@ Used car price prediction using Random Forest.
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 <a href="https://car-price-prediction-bdxxqvprffszgjrn9bej73.streamlit.app/">
-<img src="https://img.shields.io/badge/Live-Application-2ea44f?style=for-the-badge&logo=streamlit">
+<img src="https://img.shields.io/badge/Live Application-2ea44f?style=for-the-badge&logo=streamlit">
 </a>
 <a href="https://car-price-prediction-3-ooum.onrender.com/docs">
-<img src="https://img.shields.io/badge/Backend-API-0078D4?style=for-the-badge">
+<img src="https://img.shields.io/badge/Backend API-0078D4?style=for-the-badge">
 </a>
 
 </td>
