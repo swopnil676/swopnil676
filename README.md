@@ -133,6 +133,7 @@ Content-based movie recommendations using TF-IDF.
 <tr>
 <td width="33%" align="center">
 <!-- Project 1: Moodline -->
+  
 ### 🎭 Moodline – Emotion Intelligence System
 
 Deep learning-based text emotion detection using BiGRU.
@@ -150,6 +151,7 @@ Deep learning-based text emotion detection using BiGRU.
 
 <td width="33%" align="center">
 <!-- Project 2: AI Video Assistant -->
+  
 ### 🎬 AI Video Assistant
 
 Video transcription, summarization, insights and RAG-based chatbot.
@@ -161,6 +163,7 @@ Video transcription, summarization, insights and RAG-based chatbot.
 
 <td width="33%" align="center">
 <!-- Project 3: AI Research System -->
+  
 ### 🔬 Multi-Agent AI Research System
 
 AI-powered research, web search, report generation and evaluation.
@@ -177,6 +180,7 @@ AI-powered research, web search, report generation and evaluation.
 <tr>
 <td width="33%" align="center">
 <!-- Project 4: Gemini Chatbot -->
+  
 ### 🤖 Gemini Terminal Chatbot
 
 LLM-powered terminal chatbot using Gemini.
@@ -188,6 +192,7 @@ LLM-powered terminal chatbot using Gemini.
 
 <td width="33%" align="center">
 <!-- Project 5: CineSage -->
+  
 ### 🎬 CineSage – AI Movie Information Extractor
 
 Extracts structured movie information from natural-language descriptions using LLMs.
@@ -197,6 +202,7 @@ Extracts structured movie information from natural-language descriptions using L
 
 <td width="33%" align="center">
 <!-- Project 6: More Projects -->
+  
 ### 🚀 More GenAI Projects
 
 Exploring LLMs, AI agents, and intelligent applications.
