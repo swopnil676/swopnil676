@@ -387,14 +387,48 @@ AI-powered movie information and structured output application.
 
 ## 📊 GitHub Analytics
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=swopnil676&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub stats">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=swopnil676&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Top languages">
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=swopnil676&theme=tokyonight&hide_border=true" alt="GitHub streak">
-</p>
+<table>
+<tr>
+
+<td style="border: 2px solid #E3B341; border-radius: 10px; padding: 5px;">
+
+<a href="https://github.com/swopnil676">
+  <img
+    height="180"
+    src="https://github-readme-stats.shion.dev/api?username=swopnil676&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=E3B341&icon_color=F0C75E&text_color=C9D1D9"
+  />
+</a>
+
+</td>
+
+<td style="border: 2px solid #E3B341; border-radius: 10px; padding: 5px;">
+
+<a href="https://github.com/swopnil676">
+  <img
+    height="180"
+    src="https://streak-stats.demolab.com/?user=swopnil676&hide_border=true&background=0D1117&border=3D3420&stroke=3D3420&ring=E3B341&fire=F0C75E&currStreakNum=F0C75E&sideNums=E3B341&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=8B9498"
+  />
+</a>
+
+</td>
+
+<td style="border: 2px solid #E3B341; border-radius: 10px; padding: 5px;">
+
+<a href="https://github.com/swopnil676">
+  <img
+    height="180"
+    src="https://github-readme-stats.shion.dev/api/top-langs/?username=swopnil676&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=E3B341&text_color=C9D1D9"
+  />
+</a>
+
+</td>
+
+</tr>
+</table>
+
+</div>
 
 ---
 
