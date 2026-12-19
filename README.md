@@ -28,6 +28,7 @@
 - 🎯 Career interests: **AI Platform Engineering** and **AI for Developer Engineering**
 - 🤝 Interested in Open Source and AI/ML projects
 - 📫 Email: **swopnilbiswas437@gmail.com**
+- 🚀 **Explore My Portfolio:** [Swopnil Biswas – Portfolio](https://swopnil-biswas-professional-portfol.vercel.app/)
 
 ---
 
@@ -521,9 +522,10 @@ Analyzes resumes using AI and RAG (Retrieval-Augmented Generation) to retrieve r
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/swopnil676)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/swopnilbiswas/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/swopnil_biswas)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/SwopnilBiswas)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:swopnilbiswas437@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Swopnil_exe/)
+[![Codolio](https://img.shields.io/badge/Codolio-6C47FF?style=for-the-badge&logo=codeforces&logoColor=white)](https://codolio.com/profile/AgentHuman)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:swopnilbiswas186@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://swopnil-biswas-professional-portfol.vercel.app/)
 
 ---
 
