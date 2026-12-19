@@ -527,40 +527,41 @@ Extracts structured movie information from natural-language descriptions using L
 
 <table>
 <tr>
-
-<td style="border: 2px solid #E3B341; border-radius: 10px; padding: 5px;">
+<td align="center" valign="top" style="border: 2px solid #E3B341; border-radius: 10px; padding: 8px;">
 
 <a href="https://github.com/swopnil676">
-  <img
-    height="180"
-    src="https://github-readme-stats.shion.dev/api?username=swopnil676&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=E3B341&icon_color=F0C75E&text_color=C9D1D9"
-  />
+<img
+  height="180"
+  src="https://github-readme-stats.shion.dev/api?username=swopnil676&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=E3B341&icon_color=F0C75E&text_color=C9D1D9"
+  alt="GitHub Stats"
+/>
 </a>
 
 </td>
 
-<td style="border: 2px solid #E3B341; border-radius: 10px; padding: 5px;">
+<td align="center" valign="top" style="border: 2px solid #E3B341; border-radius: 10px; padding: 8px;">
 
 <a href="https://github.com/swopnil676">
-  <img
-    height="180"
-    src="https://streak-stats.demolab.com/?user=swopnil676&hide_border=true&background=0D1117&border=3D3420&stroke=3D3420&ring=E3B341&fire=F0C75E&currStreakNum=F0C75E&sideNums=E3B341&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=8B9498"
-  />
+<img
+  height="180"
+  src="https://streak-stats.demolab.com/?user=swopnil676&hide_border=true&background=0D1117&border=3D3420&stroke=3D3420&ring=E3B341&fire=F0C75E&currStreakNum=F0C75E&sideNums=E3B341&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=8B9498"
+  alt="GitHub Streak Stats"
+/>
 </a>
 
 </td>
 
-<td style="border: 2px solid #E3B341; border-radius: 10px; padding: 5px;">
+<td align="center" valign="top" style="border: 2px solid #E3B341; border-radius: 10px; padding: 8px;">
 
 <a href="https://github.com/swopnil676">
-  <img
-    height="180"
-    src="https://github-readme-stats.shion.dev/api/top-langs/?username=swopnil676&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=E3B341&text_color=C9D1D9"
-  />
+<img
+  height="180"
+  src="https://github-readme-stats.shion.dev/api/top-langs/?username=swopnil676&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=E3B341&text_color=C9D1D9"
+  alt="Top Languages"
+/>
 </a>
 
 </td>
-
 </tr>
 </table>
 
