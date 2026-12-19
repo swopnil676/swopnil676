@@ -160,6 +160,9 @@ Machine learning-based heart stroke prediction.
 <a href="https://github.com/swopnil676/HEART-STROKE-PREDICTION">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
+<a href="https://heart-stroke-prediction-gm4vbnkjarhaum5wf6sl3w.streamlit.app/">
+<img src="https://img.shields.io/badge/Live_Application-2ea44f?style=for-the-badge&logo=streamlit">
+</a>
 
 </td>
 <td width="50%" align="center">
@@ -172,6 +175,9 @@ Predicting room types using NYC accommodation data.
 
 <a href="https://github.com/swopnil676/NYC-ROOM-TYPE-PREDICTOR">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+<a href="https://nyc-room-type-predictor-1-dp6t.onrender.com/">
+<img src="https://img.shields.io/badge/Live_Application-2ea44f?style=for-the-badge&logo=streamlit">
 </a>
 
 </td>
@@ -293,13 +299,13 @@ LLM-powered terminal chatbot using Gemini.
 
 <td width="33%" align="center">
 
-### 🎬 CineSage – AI Movie Information Extractor
+### 📄 AI Resume Analyzer
 
-Extracts structured movie information from natural-language descriptions using LLMs.
+Analyzes resumes using AI and RAG (Retrieval-Augmented Generation) to retrieve relevant context, extract candidate information, identify skills, and generate structured insights.
 
-**Tech Stack:** Python, Pydantic, LangChain, Generative AI.
+**Tech Stack:** Python, RAG, LangChain, Pydantic, Generative AI.
 
-<a href="https://github.com/swopnil676/CineSage">
+<a href="https://github.com/swopnil676/AI-RESUME-ANALYZER">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
