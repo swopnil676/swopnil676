@@ -50,10 +50,10 @@ Lifestyle-based mental health score prediction.
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 <a href="https://mental-health-score-predictor-1-ldvt.onrender.com">
-<img src="https://img.shields.io/badge/Live Application-2ea44f?style=for-the-badge&logo=render">
+<img src="https://img.shields.io/badge/Live_Application-2ea44f?style=for-the-badge&logo=render">
 </a>
 <a href="https://mental-health-score-predictor-t3vo.onrender.com/docs">
-<img src="https://img.shields.io/badge/Backend API-0078D4?style=for-the-badge">
+<img src="https://img.shields.io/badge/Backend_API-0078D4?style=for-the-badge">
 </a>
 
 </td>
@@ -69,28 +69,86 @@ Used car price prediction using Random Forest.
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 <a href="https://car-price-prediction-bdxxqvprffszgjrn9bej73.streamlit.app/">
-<img src="https://img.shields.io/badge/Live Application-2ea44f?style=for-the-badge&logo=streamlit">
+<img src="https://img.shields.io/badge/Live_Application-2ea44f?style=for-the-badge&logo=streamlit">
 </a>
 <a href="https://car-price-prediction-3-ooum.onrender.com/docs">
-<img src="https://img.shields.io/badge/Backend API-0078D4?style=for-the-badge">
+<img src="https://img.shields.io/badge/Backend_API-0078D4?style=for-the-badge">
 </a>
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" align="center">
 
-### 💬 Sentiment Analysis CLI
+### 💳 Credit Risk Prediction System
 
-Text sentiment analysis using VADER.
+Predicts loan default risk using machine learning classification.
 
-**Tech Stack:** Python, NLTK, VADER, JSON, OOP.
+**Tech Stack:** Python, Pandas, Scikit-learn, XGBoost, FastAPI.
 
-<a href="https://github.com/swopnil676/AI-POWERED-SENTIMENT-ANALYSIS-TOOL">
+<a href="https://github.com/swopnil676/CREDIT-RISK-PREDICTION-SYSTEM">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+<a href="https://credit-risk-prediction-system-1vdj.onrender.com">
+<img src="https://img.shields.io/badge/Live_Application-2ea44f?style=for-the-badge&logo=render">
 </a>
 
 </td>
+<td width="50%" align="center">
+
+### 🛒 Customer Purchase Predictor
+
+Predicts customer purchase probability using browsing behavior.
+
+**Tech Stack:** Python, Pandas, Scikit-learn, Random Forest, FastAPI.
+
+<a href="https://github.com/swopnil676/CUSTOMER-PURCHASE-PREDICTOR">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+<a href="https://customer-purchase-predictor.onrender.com">
+<img src="https://img.shields.io/badge/Live_Application-2ea44f?style=for-the-badge&logo=render">
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+### 📊 XGBoost Marks Prediction
+
+Student marks prediction using XGBoost regression.
+
+**Tech Stack:** Python, Pandas, NumPy, Scikit-learn, XGBoost, Streamlit.
+
+<a href="https://github.com/swopnil676/XGboost-Marks-Prediction">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+<a href="https://xgboost-marks-prediction-pz3bkdektzufbh3va5urjs.streamlit.app/">
+<img src="https://img.shields.io/badge/Live_Application-2ea44f?style=for-the-badge&logo=streamlit">
+</a>
+
+</td>
+<td width="50%" align="center">
+
+### 🚚 Food Delivery Time Prediction
+
+Predicts food delivery time using Random Forest regression.
+
+**Tech Stack:** Python, Pandas, NumPy, Scikit-learn, Random Forest, Streamlit.
+
+<a href="https://github.com/swopnil676/Random-forest-Food-Delivery">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+<a href="https://random-forest-food-delivery-gm2sikmbh6dhjn7fnhd7vy.streamlit.app/">
+<img src="https://img.shields.io/badge/Live_Application-2ea44f?style=for-the-badge&logo=streamlit">
+</a>
+
+</td>
+</tr>
+
+<tr>
 <td width="50%" align="center">
 
 ### ❤️ Heart Stroke Prediction
@@ -104,8 +162,6 @@ Machine learning-based heart stroke prediction.
 </a>
 
 </td>
-</tr>
-<tr>
 <td width="50%" align="center">
 
 ### 🏠 NYC Room Type Predictor
@@ -119,17 +175,30 @@ Predicting room types using NYC accommodation data.
 </a>
 
 </td>
+</tr>
+
+<tr>
 <td width="50%" align="center">
 
 ### 🎬 Movie Recommendation System
 
 Content-based movie recommendations using TF-IDF.
 
-**Tech Stack:** Python, Pandas, Scikit-learn, TF-IDF, NLP.
+**Tech Stack:** Python, Pandas, Scikit-learn, TF-IDF, NLP, Streamlit.
 
 <a href="https://github.com/swopnil676/MOVIE-RECOMENDATION-SYSTEM">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
+<a href="https://movie-recomendation-system-dwp8gxdy6vpeopamtkm9cd.streamlit.app/">
+<img src="https://img.shields.io/badge/Live_Application-2ea44f?style=for-the-badge&logo=streamlit">
+</a>
+
+</td>
+<td width="50%" align="center">
+
+### 🚀 More ML Projects
+
+Continuously exploring machine learning, data science, predictive modeling, and real-world applications.
 
 </td>
 </tr>
@@ -142,45 +211,60 @@ Content-based movie recommendations using TF-IDF.
 <table>
 <tr>
 <td width="33%" align="center">
-<!-- Project 1: Moodline -->
-  
+
 ### 🎭 Moodline – Emotion Intelligence System
 
 Deep learning-based text emotion detection using BiGRU.
 
-**Tech Stack:** Python, NLP, Deep Learning, BiGRU.
+**Tech Stack:** Python, NLP, TensorFlow, Deep Learning, BiGRU.
 
 <a href="https://github.com/swopnil676/EMOTIONS-INTELLIGENCE-SYSTEM">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 <a href="https://emotions-intelligence-system.onrender.com">
-<img src="https://img.shields.io/badge/Live Application-2ea44f?style=for-the-badge&logo=render">
+<img src="https://img.shields.io/badge/Live_Application-2ea44f?style=for-the-badge&logo=render">
 </a>
 <a href="https://emotions-intelligence-system.onrender.com/docs">
-<img src="https://img.shields.io/badge/Backend API-0078D4?style=for-the-badge">
+<img src="https://img.shields.io/badge/Backend_API-0078D4?style=for-the-badge">
 </a>
+
 </td>
 
 <td width="33%" align="center">
-<!-- Project 2: AI Video Assistant -->
-  
+
+### 💬 Sentiment Analysis CLI
+
+Command-line sentiment analysis tool using VADER to identify text polarity.
+
+**Tech Stack:** Python, NLTK, VADER, JSON, OOP.
+
+<a href="https://github.com/swopnil676/AI-POWERED-SENTIMENT-ANALYSIS-TOOL">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</td>
+
+<td width="33%" align="center">
+
 ### 🎬 AI Video Assistant
 
-Video transcription, summarization, insights and RAG-based chatbot.
+Video transcription, summarization, insights, and RAG-based chatbot.
 
 **Tech Stack:** Python, Streamlit, Whisper, LangChain, LLMs.
 
 <a href="https://github.com/swopnil676/AI-Video-Assistant">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
-</td>
 
+</td>
+</tr>
+
+<tr>
 <td width="33%" align="center">
-<!-- Project 3: AI Research System -->
-  
+
 ### 🔬 Multi-Agent AI Research System
 
-AI-powered research, web search, report generation and evaluation.
+AI-powered research, web search, report generation, and evaluation.
 
 **Tech Stack:** Python, Streamlit, LangChain, Tavily, LLMs.
 
@@ -188,15 +272,13 @@ AI-powered research, web search, report generation and evaluation.
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 <a href="https://ai-research-system-6gg23ngynkanpldfcynmtt.streamlit.app/">
-<img src="https://img.shields.io/badge/Live Application-2ea44f?style=for-the-badge&logo=streamlit">
+<img src="https://img.shields.io/badge/Live_Application-2ea44f?style=for-the-badge&logo=streamlit">
 </a>
-</td>
-</tr>
 
-<tr>
+</td>
+
 <td width="33%" align="center">
-<!-- Project 4: Gemini Chatbot -->
-  
+
 ### 🤖 Gemini Terminal Chatbot
 
 LLM-powered terminal chatbot using Gemini.
@@ -206,34 +288,24 @@ LLM-powered terminal chatbot using Gemini.
 <a href="https://github.com/swopnil676/Gemini-3.6-Flash-Terminal-Chatbot">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
+
 </td>
 
 <td width="33%" align="center">
-<!-- Project 5: CineSage -->
-  
+
 ### 🎬 CineSage – AI Movie Information Extractor
 
 Extracts structured movie information from natural-language descriptions using LLMs.
 
 **Tech Stack:** Python, Pydantic, LangChain, Generative AI.
 
-<a href="https://github.com/swopnil676/MOVIE-RECOMENDATION-SYSTEM">
+<a href="https://github.com/swopnil676/CineSage">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
-</td>
 
-<td width="33%" align="center">
-<!-- Project 6: More Projects -->
-  
-### 🚀 More GenAI Projects
-
-Exploring LLMs, AI agents, and intelligent applications.
 </td>
 </tr>
-
-<!-- Add future projects in a new row with three cells -->
 </table>
-
 
 ---
 
