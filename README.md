@@ -527,6 +527,7 @@ Extracts structured movie information from natural-language descriptions using L
 
 <table>
 <tr>
+
 <td align="center" valign="top" style="border: 2px solid #E3B341; border-radius: 10px; padding: 8px;">
 
 <a href="https://github.com/swopnil676">
@@ -557,11 +558,12 @@ Extracts structured movie information from natural-language descriptions using L
 <img
   height="180"
   src="https://github-readme-stats.shion.dev/api/top-langs/?username=swopnil676&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=E3B341&text_color=C9D1D9"
-  alt="Top Languages"
+  alt="Most Used Languages"
 />
 </a>
 
 </td>
+
 </tr>
 </table>
 
