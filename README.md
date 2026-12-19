@@ -313,7 +313,8 @@ Extracts structured movie information from natural-language descriptions using L
 
 <table>
 <tr>
-<td align="center" width="100%">
+<!-- <td align="center" width="100%"> -->
+<td width="50%" align="center" valign="top">
 
 ### ⚡ Data Structures & Algorithms in C++
 
