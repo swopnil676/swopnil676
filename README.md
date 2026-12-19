@@ -335,26 +335,27 @@ Extracts structured movie information from natural-language descriptions using L
 
 <table>
 <tr>
-<td width="50%" align="center">
+<td width="50%" align="center" valign="top">
 
 ### 📚 Student Management System
 
-<p>Manages student records and information.</p>
+<p>Manages student records, personal information, and academic details.</p>
 
-**Python • OOP • File Handling**
+<p><strong>Python • OOP • File Handling</strong></p>
 
 <a href="https://github.com/swopnil676/STUDENT-MANAGEMENT-SYSTEM">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
 </td>
-<td width="50%" align="center">
+
+<td width="50%" align="center" valign="top">
 
 ### 🏦 Bank Management System
 
-<p>Manages customer accounts and transactions.</p>
+<p>Manages customer accounts, deposits, withdrawals, and transactions.</p>
 
-**Python • CSV • OOP**
+<p><strong>Python • CSV • OOP</strong></p>
 
 <a href="https://github.com/swopnil676/BANK-MANAGEMENT-SYSTEM">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
@@ -364,26 +365,27 @@ Extracts structured movie information from natural-language descriptions using L
 </tr>
 
 <tr>
-<td width="50%" align="center">
+<td width="50%" align="center" valign="top">
 
 ### 🏥 Hospital Management System
 
-<p>Manages patient records with GUI and CLI support.</p>
+<p>Manages patient records and hospital information with GUI and CLI support.</p>
 
-**Python • Tkinter • CSV • OOP**
+<p><strong>Python • Tkinter • CSV • OOP</strong></p>
 
 <a href="https://github.com/swopnil676/HOSPITAL-MANAGEMENT-SYSTEM">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
 </td>
-<td width="50%" align="center">
+
+<td width="50%" align="center" valign="top">
 
 ### 🎟️ Movie Ticket Booking System
 
-<p>Manages movies, seats, bookings, and cancellations.</p>
+<p>Manages movie listings, seat selection, ticket bookings, and cancellations.</p>
 
-**Python • CSV • OOP**
+<p><strong>Python • CSV • OOP</strong></p>
 
 <a href="https://github.com/swopnil676/MOVIE-TICKET-BOOKING-SYSTEM">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
@@ -393,26 +395,27 @@ Extracts structured movie information from natural-language descriptions using L
 </tr>
 
 <tr>
-<td width="50%" align="center">
+<td width="50%" align="center" valign="top">
 
 ### 📊 Student Result Management System
 
-<p>Manages student results, report cards, and rankings.</p>
+<p>Manages student marks, result processing, report cards, and rankings.</p>
 
-**Python • JSON • OOP**
+<p><strong>Python • JSON • OOP</strong></p>
 
 <a href="https://github.com/swopnil676/STUDENT-RESULT-MANAGEMENT-SYSTEM">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
 </td>
-<td width="50%" align="center">
+
+<td width="50%" align="center" valign="top">
 
 ### 📋 Attendance Management System
 
-<p>Tracks student attendance using persistent JSON storage.</p>
+<p>Tracks student attendance, maintains records, and stores data persistently.</p>
 
-**Python • JSON • CLI**
+<p><strong>Python • JSON • CLI</strong></p>
 
 <a href="https://github.com/swopnil676/ATTENDENCE-MANAGEMENT-SYSTEM">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
@@ -422,26 +425,27 @@ Extracts structured movie information from natural-language descriptions using L
 </tr>
 
 <tr>
-<td width="50%" align="center">
+<td width="50%" align="center" valign="top">
 
 ### 📖 Library Management System
 
-<p>Manages books, searches, issue and return operations.</p>
+<p>Manages book collections, searching, issuing, and returning operations.</p>
 
-**Python • CSV • File Handling**
+<p><strong>Python • CSV • File Handling</strong></p>
 
 <a href="https://github.com/swopnil676/LIBRARY-MANAGEMENT-SYSTEM">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
 </td>
-<td width="50%" align="center">
+
+<td width="50%" align="center" valign="top">
 
 ### 🚘 Car Rental Management System
 
-<p>Manages cars, customers, rentals, returns, and availability.</p>
+<p>Manages vehicle records, customers, rentals, returns, and availability.</p>
 
-**Python • CSV • OOP**
+<p><strong>Python • CSV • OOP</strong></p>
 
 <a href="https://github.com/swopnil676/CAR-RENTAL-MANAGEMENT-SYSTEM">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
@@ -450,7 +454,6 @@ Extracts structured movie information from natural-language descriptions using L
 </td>
 </tr>
 </table>
-
 
 ---
 
