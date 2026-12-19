@@ -313,14 +313,13 @@ Extracts structured movie information from natural-language descriptions using L
 
 <table>
 <tr>
-<!-- <td align="center" width="100%"> -->
-<td width="50%" align="center" valign="top">
+<td width="100%" align="center" valign="top">
 
 ### ⚡ Data Structures & Algorithms in C++
 
-<p>A collection of DSA problems and solutions focused on algorithms, STL, coding patterns, and problem-solving.</p>
+<p>A collection of Data Structures and Algorithms problems and solutions focused on algorithmic thinking, STL, coding patterns, and competitive programming.</p>
 
-**C++ • STL • LeetCode • Codeforces**
+<p><strong>C++ • STL • LeetCode • Codeforces</strong></p>
 
 <a href="https://github.com/swopnil676/Data-Structures-and-Algorithms-in-CPP">
 <img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white">
