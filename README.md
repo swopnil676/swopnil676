@@ -222,6 +222,23 @@ An AI-powered email spam detection system that uses an LSTM neural network and N
 </td>
 <td width="50%" align="center">
 
+### 📈 Sales Prediction System
+
+A machine learning-powered sales prediction system that analyzes historical sales data to predict sales and support data-driven business decisions.
+
+**Tech Stack:** Python, Pandas, NumPy, Scikit-learn, Machine Learning, FastAPI, HTML, CSS, JavaScript.
+
+<a href="https://github.com/swopnil676/SALES-PREDICTION-SYSTEM">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+<a href="https://sales-prediction-system-woad.vercel.app/">
+<img src="https://img.shields.io/badge/Live_Application-000000?style=for-the-badge&logo=vercel&logoColor=white">
+</a>
+
+</td>
+<td width="50%" align="center">
+
 ### 🚀 More ML Projects
 
 Continuously exploring machine learning, data science, predictive modeling, and real-world applications.
