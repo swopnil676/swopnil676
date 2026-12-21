@@ -216,7 +216,9 @@ An AI-powered email spam detection system that uses an LSTM neural network and N
 <a href="https://email-spam-detection-system-vfqf.onrender.com/">
 <img src="https://img.shields.io/badge/Live_Application-2ea44f?style=for-the-badge&logo=render&logoColor=white">
 </a>
+</tr>
 
+<tr>
 </td>
 <td width="50%" align="center">
 
