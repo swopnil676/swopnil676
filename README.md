@@ -202,6 +202,23 @@ Content-based movie recommendations using TF-IDF.
 
 </td>
 <td width="50%" align="center">
+  
+### 📧 Email Spam Detection System
+
+An AI-powered email spam detection system that uses an LSTM neural network and NLP techniques to classify emails as spam or legitimate.
+
+**Tech Stack:** Python, TensorFlow, Keras, LSTM, NLP, NLTK, FastAPI, HTML, CSS, JavaScript.
+
+<a href="https://github.com/swopnil676/EMAIL-SPAM-DETECTION-SYSTEM">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+<a href="https://email-spam-detection-system-vfqf.onrender.com/">
+<img src="https://img.shields.io/badge/Live_Application-2ea44f?style=for-the-badge&logo=render&logoColor=white">
+</a>
+
+</td>
+<td width="50%" align="center">
 
 ### 🚀 More ML Projects
 
