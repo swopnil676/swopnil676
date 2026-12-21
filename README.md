@@ -575,19 +575,19 @@ Analyzes resumes using AI and RAG (Retrieval-Augmented Generation) to retrieve r
 <td align="center" width="33%">
 <b>📈 GitHub Stats</b>
 <br><br>
-<img src="https://github-readme-stats.vercel.app/api?username=swopnil676&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=E3B341&icon_color=F0C75E&text_color=C9D1D9" width="100%" alt="GitHub Stats"/>
+<img src="https://github-stats-extended.vercel.app/api?username=swopnil676&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=E3B341&icon_color=F0C75E&text_color=C9D1D9" alt="GitHub Stats"/>
 </td>
 
 <td align="center" width="33%">
 <b>🔥 GitHub Streak</b>
 <br><br>
-<img src="https://streak-stats.demolab.com/?user=swopnil676&hide_border=true&background=0D1117&ring=E3B341&fire=F0C75E&currStreakNum=F0C75E&sideNums=E3B341&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=8B9498" width="100%" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com/?user=swopnil676&hide_border=true&background=0D1117&ring=E3B341&fire=F0C75E&currStreakNum=F0C75E&sideNums=E3B341&currStreakLabel=C9D1D9&sideLabels=C9D1D9&dates=8B9498" alt="GitHub Streak"/>
 </td>
 
 <td align="center" width="33%">
 <b>💻 Top Languages</b>
 <br><br>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=swopnil676&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=E3B341&text_color=C9D1D9" width="100%" alt="Most Used Languages"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=swopnil676&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=E3B341&text_color=C9D1D9" alt="Most Used Languages"/>
 </td>
 
 </tr>
