@@ -275,14 +275,18 @@ Deep learning-based text emotion detection using BiGRU.
 
 <td width="33%" align="center">
 
-### 💬 Sentiment Analysis CLI
+### 🌦️ Real-Time Weather App
 
-Command-line sentiment analysis tool using VADER to identify text polarity.
+A modern, responsive weather dashboard that fetches live weather data for cities worldwide using the Open-Meteo API.
 
-**Tech Stack:** Python, NLTK, VADER, JSON, OOP.
+**Tech Stack:** Python, Streamlit, Open-Meteo API, JSON, urllib.
 
-<a href="https://github.com/swopnil676/AI-POWERED-SENTIMENT-ANALYSIS-TOOL">
+<a href="https://github.com/swopnil676/REAL-TIME-WEATHER-APP">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+<a href="https://real-time-weather-app-iketz67hskokaewm6pgu7h.streamlit.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white">
 </a>
 
 </td>
