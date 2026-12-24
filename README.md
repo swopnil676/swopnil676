@@ -284,9 +284,8 @@ A modern, responsive weather dashboard that fetches live weather data for cities
 <a href="https://github.com/swopnil676/REAL-TIME-WEATHER-APP">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
-
 <a href="https://real-time-weather-app-iketz67hskokaewm6pgu7h.streamlit.app/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white">
+<img src="https://img.shields.io/badge/Live_Application-2ea44f?style=for-the-badge&logo=streamlit">
 </a>
 
 </td>
@@ -301,6 +300,9 @@ Video transcription, summarization, insights, and RAG-based chatbot.
 
 <a href="https://github.com/swopnil676/AI-Video-Assistant">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+<a href="https://github.com/AkarshVyas/AI-Video-Assistant-">
+<img src="https://img.shields.io/badge/LIVE_DEMO-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white">
 </a>
 
 </td>
