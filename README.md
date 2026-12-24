@@ -322,14 +322,17 @@ AI-powered research, web search, report generation, and evaluation.
 
 <td width="33%" align="center">
 
-### 🤖 Gemini Terminal Chatbot
+### 🤖 Gemini AI Chatbot
 
-LLM-powered terminal chatbot using Gemini.
+LLM-powered AI chatbot using Gemini.
 
-**Tech Stack:** Python, Google Gemini API, LLMs.
+**Tech Stack:** Python, Google Gemini API, LLMs, Streamlit.
 
-<a href="https://github.com/swopnil676/Gemini-3.6-Flash-Terminal-Chatbot">
+<a href="https://github.com/swopnil676/GEMINI-AI-CHATBOT">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+<a href="https://gemini-ai-chatbot-fbdyj3wveuddsuxzxphpch.streamlit.app/">
+<img src="https://img.shields.io/badge/Live_Application-2ea44f?style=for-the-badge&logo=streamlit">
 </a>
 
 </td>
