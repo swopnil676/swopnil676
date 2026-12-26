@@ -302,7 +302,7 @@ Video transcription, summarization, insights, and RAG-based chatbot.
 <a href="https://github.com/swopnil676/AI-Video-Assistant">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
-<a href="https://github.com/swopnil676/AI-Video-Assistant">
+<a href="https://github.com/AkarshVyas/AI-Video-Assistant-">
 <img src="https://img.shields.io/badge/PROJECT_DETAILS-0078D4?style=for-the-badge&logo=readthedocs&logoColor=white">
 </a>
 
