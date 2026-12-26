@@ -27,7 +27,7 @@
 - 🌱 Exploring backend engineering, AI application architecture, and scalable systems
 - 🎯 Career interests: **AI Platform Engineering** and **AI for Developer Engineering**
 - 🤝 Interested in Open Source and AI/ML projects
-- 📫 Email: **swopnilbiswas437@gmail.com**
+- 📫 Email: **swopnilbiswas186@gmail.com**
 - 🚀 **Explore My Portfolio:** [Swopnil Biswas – Portfolio](https://swopnil-biswas-professional-portfol.vercel.app/)
 
 ---
@@ -302,8 +302,8 @@ Video transcription, summarization, insights, and RAG-based chatbot.
 <a href="https://github.com/swopnil676/AI-Video-Assistant">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
-<a href="https://github.com/AkarshVyas/AI-Video-Assistant-">
-<img src="https://img.shields.io/badge/LIVE_DEMO-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white">
+<a href="https://github.com/swopnil676/AI-Video-Assistant">
+<img src="https://img.shields.io/badge/PROJECT_DETAILS-0078D4?style=for-the-badge&logo=readthedocs&logoColor=white">
 </a>
 
 </td>
