@@ -253,7 +253,7 @@ Continuously exploring machine learning, data science, predictive modeling, and 
 
 <table>
 <tr>
-<td width="33%" align="center">
+<td width="50%" align="center">
 
 ### 🎭 Moodline – Emotion Intelligence System
 
@@ -272,8 +272,7 @@ Deep learning-based text emotion detection using BiGRU.
 </a>
 
 </td>
-
-<td width="33%" align="center">
+<td width="50%" align="center">
 
 ### 🌦️ Real-Time Weather App
 
@@ -289,8 +288,10 @@ A modern, responsive weather dashboard that fetches live weather data for cities
 </a>
 
 </td>
+</tr>
 
-<td width="33%" align="center">
+<tr>
+<td width="50%" align="center">
 
 ### 🎬 AI Video Assistant
 
@@ -306,10 +307,7 @@ Video transcription, summarization, insights, and RAG-based chatbot.
 </a>
 
 </td>
-</tr>
-
-<tr>
-<td width="33%" align="center">
+<td width="50%" align="center">
 
 ### 🔬 Multi-Agent AI Research System
 
@@ -325,12 +323,14 @@ AI-powered research, web search, report generation, and evaluation.
 </a>
 
 </td>
+</tr>
 
-<td width="33%" align="center">
+<tr>
+<td width="50%" align="center">
 
 ### 🤖 Gemini AI Chatbot
 
-LLM-powered AI chatbot using Gemini.
+LLM-powered AI chatbot using Google's Gemini model.
 
 **Tech Stack:** Python, Google Gemini API, LLMs, Streamlit.
 
@@ -342,18 +342,47 @@ LLM-powered AI chatbot using Gemini.
 </a>
 
 </td>
-
-<td width="33%" align="center">
+<td width="50%" align="center">
 
 ### 📄 AI Resume Analyzer
 
-Analyzes resumes using AI and RAG (Retrieval-Augmented Generation) to retrieve relevant context, extract candidate information, identify skills, and generate structured insights.
+Analyzes resumes using RAG to extract candidate information, identify skills, retrieve relevant context, and generate structured insights.
 
 **Tech Stack:** Python, RAG, LangChain, Pydantic, Generative AI.
 
 <a href="https://github.com/swopnil676/AI-RESUME-ANALYZER">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+### 💻 AI Coding Agent
+
+An intelligent coding assistant that converts natural-language instructions into actions within your project folder. It can manage files, generate code, execute commands, and perform calculations with human approval.
+
+**Tech Stack:** Python, Streamlit, LangChain, Groq API, gpt-oss-120b.
+
+<a href="https://github.com/swopnil676/AI-CODING-AGENT">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+<a href="https://ai-coding-agent-akzewibnrn2xgxpvxlffw6.streamlit.app/">
+<img src="https://img.shields.io/badge/Live_Application-2ea44f?style=for-the-badge&logo=streamlit">
+</a>
+
+</td>
+<td width="50%" align="center">
+
+### 🚀 More Generative AI Projects
+
+Exploring and building more intelligent applications using LLMs, AI agents, RAG pipelines, and modern generative AI technologies.
+
+**Tech Stack:** Python, LangChain, LLMs, RAG, AI Agents.
+
+**More projects coming soon!**
 
 </td>
 </tr>
